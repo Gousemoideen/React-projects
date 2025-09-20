@@ -1,0 +1,88 @@
+body {
+    background-color: rgb(255, 255, 255);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+h1 {
+    
+    text-align: center;
+    background-color: rgb(158, 63, 0);
+    border-radius: 10px;
+    width: 300px;
+    padding: 0px;
+    margin: 0px;
+    color: beige;
+}
+
+input {
+    border-radius: 5px;
+    width: 200px;
+    height: 25px;
+    border: 2px solid black;
+    display: block;
+    margin-bottom: 20px;  
+}
+
+#tasks {
+    height: auto;
+    width: 350px;
+    background-color: rgba(61, 61, 59, 0.726);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#title {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    text-align: center;
+    margin: 0px;
+}
+
+li {
+    color: white;
+    font-family: cursive;
+    border: 2px solid black;
+    padding: 5px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.btn {
+    border-radius: 5px;
+    border: 0px;
+    font-size: 15px;
+    
+    margin-left: 10px;
+    color: white;
+}
+
+#add {
+    margin: 0px;
+    background-color: brown;
+    color: white;
+    font-size: 18px;
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.del {
+    background-color: rgba(196, 0, 0, 0.925);
+    margin-left: 50px;
+    font-size: 18px;
+}
+
+#toptitle {
+    margin-top: 10px;
+}
